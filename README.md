@@ -1,5 +1,7 @@
 # Podly MCP Server
 
+[![Podly MCP connector](https://glama.ai/mcp/connectors/co.podly/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.podly/mcp)
+
 Connect AI assistants (**Claude**, **ChatGPT**, **Cursor**, **VS Code**, **Claude Code**) directly to Podly's Amazon Merch on Demand database (50M+ products), historical BSR and price tracking, and Podly Design.
 
 - **Remote MCP URL:** `https://app.podly.co/mcp/podly`
