@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.podly/mcp",
   "title": "Podly",
-  "description": "Amazon Merch on Demand research and design: 50M+ products, BSR and price history, and Podly Design.",
-  "version": "1.0.1",
+  "description": "Amazon Merch research and design: 50M+ products, Trending, Recent Sellers, Archive, and AI design.",
+  "version": "1.1.0",
   "websiteUrl": "https://podly.co/features/mcp/",
   "repository": {
     "url": "https://github.com/PodlyHQ/podly-mcp",
